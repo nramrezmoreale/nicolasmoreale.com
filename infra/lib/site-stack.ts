@@ -240,7 +240,8 @@ function handler(event) {
     const subscribers = [{ subscriptionType: 'EMAIL', address: props.alertEmail }];
     new budgets.CfnBudget(this, 'MonthlyBudget', {
       budget: {
-        budgetName: 'monthly-account-budget',
+        // No fixed budgetName: a fixed name blocks CloudFormation from replacing the budget
+        // (for example when the alert email changes), because the old one still holds it.
         budgetType: 'COST',
         timeUnit: 'MONTHLY',
         budgetLimit: { amount: props.monthlyBudgetUsd, unit: 'USD' },
