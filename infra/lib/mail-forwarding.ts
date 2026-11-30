@@ -52,10 +52,6 @@ export class MailForwarding extends Construct {
       mailFromDomain: `mail.${domain}`,
     });
 
-    // While the account is in the SES sandbox, SES only delivers to verified addresses.
-    // Creating this identity emails a verification link to the personal inbox.
-    new ses.EmailIdentity(this, 'ForwardTo', { identity: ses.Identity.email(props.forwardTo) });
-
     // Mail for the domain is delivered to SES in this region.
     new route53.MxRecord(this, 'Mx', {
       zone,
