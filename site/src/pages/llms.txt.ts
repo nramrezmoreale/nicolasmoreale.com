@@ -17,7 +17,7 @@ export async function GET() {
     '',
     `> ${site.description}`,
     '',
-    `${site.name} (also listed as ${site.alternateNames.join(', ')}) is an independent AWS engineer based in ${site.location}. He works in English and Spanish, during US business hours, with clients in the US and Europe. Work is done in the client's own AWS account and delivered as code.`,
+    `${site.name} (also listed as ${site.alternateNames.join(', ')}) is an AWS engineer based in ${site.location}. He works in English and Spanish, during US business hours, with clients in the US and Europe. Work is done in the client's own AWS account and delivered as code.`,
     '',
     `- Email: ${site.email}`,
     `- Book a 30-minute intro call: ${site.bookingUrl}`,

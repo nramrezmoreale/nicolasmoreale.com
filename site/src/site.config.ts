@@ -5,7 +5,7 @@ export const site = {
   url: 'https://nicolasmoreale.com',
   title: 'AWS engineer for data, contact centers and cloud',
   description:
-    'Independent AWS engineer in Buenos Aires. I build data pipelines and data lakes, Amazon Connect contact centers, and the AWS infrastructure they run on, for teams in the US and Europe.',
+    'AWS engineer in Buenos Aires. I build data pipelines and data lakes, Amazon Connect contact centers, and the AWS infrastructure they run on, for teams in the US and Europe.',
   location: 'Buenos Aires, Argentina',
 
   email: 'hello@nicolasmoreale.com',
